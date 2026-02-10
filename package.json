@@ -1,0 +1,24 @@
+{
+  "name": "mvp-lead-management",
+  "version": "1.0.0",
+  "description": "Backend API for lead management",
+  "main": "server.js",
+  "scripts": {
+    "start": "vercel dev",
+    "dev": "vercel dev"
+  },
+  "keywords": ["express", "mongodb", "mvp", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "xlsx-js-style": "^1.2.0"
+  },
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}
